@@ -1,29 +1,18 @@
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct NodeJsEnvironment {
-    pub version: String,
-    pub npm_version: String,
-    pub node_path: String,
-}
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-Node.js-Binary — Node.js binary distribution manager.
+//!
+//! Resolves Node.js versions from version files (`.nvmrc`, `.node-version`,
+//! `package.json#engines`), plans official-distribution downloads
+//! (nodejs.org dist layout), and manages the local version store layout.
+//!
+//! Principles: single responsibility, fail-fast, secure defaults (SHA-256
+//! checksum verification before activation), deterministic tests.
+#![forbid(unsafe_code)]
 
-impl NodeJsEnvironment {
-    pub fn lts() -> Self {
-        Self {
-            version: "v20.18.0".into(),
-            npm_version: "10.8.2".into(),
-            node_path: "/usr/bin/node".into(),
-        }
-    }
-}
+mod dist;
+mod resolve;
+mod store;
 
-#[cfg(test)]
-mod tests {
-    use super::*;
-    #[test]
-    fn test_nodejs_environment_aaa() {
-        // Arrange & Act
-        let env = NodeJsEnvironment::lts();
-        // Assert
-        assert!(env.version.starts_with("v20"));
-        assert_eq!(env.node_path, "/usr/bin/node");
-    }
-}
+pub use dist::{DistFile, DistLayout, Platform};
+pub use resolve::{detect, engines_node_from_package_json, NodeVersion, VersionError, VersionFile};
+pub use store::{default_root, InstallPlan, NodeStore, StoreError};

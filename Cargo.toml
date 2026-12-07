@@ -6,3 +6,7 @@ license = "GPL-3.0-or-later"
 description = "SigmaOS Node.js-Binary component"
 
 [dependencies]
+
+[[bin]]
+name = "sigma-nodejs"
+path = "src/main.rs"

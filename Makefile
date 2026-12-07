@@ -1,9 +1,10 @@
 .PHONY: build test install clean
 build:
-	python3 -m compileall -q src
+	cargo build --release
 test:
-	python3 -m unittest discover -s tests -v
+	cargo test
 install:
+	install -Dm755 target/release/sigma-nodejs $(DESTDIR)/usr/bin/sigma-nodejs
 	install -Dm755 bin/sigma-node.js-binary $(DESTDIR)/usr/bin/sigma-node.js-binary
 clean:
-	rm -rf src/__pycache__ tests/__pycache__
+	cargo clean
