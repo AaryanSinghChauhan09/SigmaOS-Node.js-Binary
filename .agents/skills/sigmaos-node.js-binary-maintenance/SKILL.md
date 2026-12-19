@@ -1,6 +1,6 @@
 ---
 name: sigmaos-node.js-binary-maintenance
-description: Maintain SigmaOS-Node.js-Binary (system): Node.js binary distribution manager
+description: "Maintain SigmaOS-Node.js-Binary (system): Node.js binary distribution manager"
 ---
 
 # SigmaOS-Node.js-Binary Maintenance & Parity Skill
