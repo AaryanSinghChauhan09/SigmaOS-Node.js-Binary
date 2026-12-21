@@ -4,7 +4,7 @@ Node.js binary distribution manager
 
 ## Overview
 
-`SigmaOS-Node.js-Binary` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-Node.js-Binary` — Node.js binary distribution manager. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
