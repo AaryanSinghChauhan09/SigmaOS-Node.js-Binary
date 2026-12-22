@@ -5,5 +5,9 @@ description = "Node.js binary distribution manager"
 contracts = ['nodejs-dist-binary', 'npm-shim', 'v8-runtime-environment']
 upstream_inspirations = ['https://github.com/linuxmint/distributions']
 
+[contract]
+provides = []
+depends_on = ["SigmaOS-system"]
+
 [maturity]
 status = "implemented"
