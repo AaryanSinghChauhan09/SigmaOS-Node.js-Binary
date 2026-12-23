@@ -2,6 +2,7 @@
 name = "SigmaOS-Node.js-Binary"
 tier = 3
 description = "Node.js binary distribution manager"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['nodejs-dist-binary', 'npm-shim', 'v8-runtime-environment']
 upstream_inspirations = ['https://github.com/linuxmint/distributions']
@@ -12,3 +13,4 @@ depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present (.github/workflows)"
