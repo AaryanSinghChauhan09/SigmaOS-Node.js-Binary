@@ -2,6 +2,7 @@
 name = "SigmaOS-Node.js-Binary"
 tier = 3
 description = "Node.js binary distribution manager"
+license = "GPL-3.0-or-later"
 contracts = ['nodejs-dist-binary', 'npm-shim', 'v8-runtime-environment']
 upstream_inspirations = ['https://github.com/linuxmint/distributions']
 
