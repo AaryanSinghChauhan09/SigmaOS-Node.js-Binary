@@ -1,9 +1,9 @@
 # SigmaOS-Node.js-Binary
 
 - **Description:** Node.js binary distribution manager
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~782 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Depends on:** `SigmaOS-system`
 
 ## CLI
